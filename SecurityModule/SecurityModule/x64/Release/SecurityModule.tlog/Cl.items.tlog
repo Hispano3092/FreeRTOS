@@ -1,0 +1,12 @@
+C:\Users\vzhid\Desktop\program\SecurityModule\main.cpp;C:\Users\vzhid\Desktop\program\SecurityModule\SecurityModule\x64\Release\main.obj
+C:\Users\vzhid\Desktop\program\SecurityModule\security_module.cpp;C:\Users\vzhid\Desktop\program\SecurityModule\SecurityModule\x64\Release\security_module.obj
+C:\Users\vzhid\Desktop\program\SecurityModule\memory_protection.cpp;C:\Users\vzhid\Desktop\program\SecurityModule\SecurityModule\x64\Release\memory_protection.obj
+C:\Users\vzhid\Desktop\program\SecurityModule\file_utils.cpp;C:\Users\vzhid\Desktop\program\SecurityModule\SecurityModule\x64\Release\file_utils.obj
+C:\Users\vzhid\Desktop\program\SecurityModule\config_parser.cpp;C:\Users\vzhid\Desktop\program\SecurityModule\SecurityModule\x64\Release\config_parser.obj
+C:\Users\vzhid\Desktop\program\SecurityModule\signature_verification.cpp;C:\Users\vzhid\Desktop\program\SecurityModule\SecurityModule\x64\Release\signature_verification.obj
+C:\Users\vzhid\Desktop\program\SecurityModule\secure_boot.cpp;C:\Users\vzhid\Desktop\program\SecurityModule\SecurityModule\x64\Release\secure_boot.obj
+C:\Users\vzhid\Desktop\program\SecurityModule\memory_management.cpp;C:\Users\vzhid\Desktop\program\SecurityModule\SecurityModule\x64\Release\memory_management.obj
+C:\Users\vzhid\Desktop\program\SecurityModule\address_isolation.cpp;C:\Users\vzhid\Desktop\program\SecurityModule\SecurityModule\x64\Release\address_isolation.obj
+C:\Users\vzhid\Desktop\program\SecurityModule\fs_integrity.cpp;C:\Users\vzhid\Desktop\program\SecurityModule\SecurityModule\x64\Release\fs_integrity.obj
+C:\Users\vzhid\Desktop\program\SecurityModule\critical_sections.cpp;C:\Users\vzhid\Desktop\program\SecurityModule\SecurityModule\x64\Release\critical_sections.obj
+C:\Users\vzhid\Desktop\program\SecurityModule\event_logging.cpp;C:\Users\vzhid\Desktop\program\SecurityModule\SecurityModule\x64\Release\event_logging.obj

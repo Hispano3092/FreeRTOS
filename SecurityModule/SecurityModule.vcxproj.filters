@@ -1,0 +1,96 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Файлы заголовков">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;h++;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="Файлы ресурсов">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="modules">
+      <UniqueIdentifier>{dfb280be-a379-4a24-b1d6-be71e8269f26}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="main">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="utils">
+      <UniqueIdentifier>{ef3f02bc-b8d4-4b5b-835e-77bb2fd1db00}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="main.cpp">
+      <Filter>main</Filter>
+    </ClCompile>
+    <ClCompile Include="security_module.cpp">
+      <Filter>main</Filter>
+    </ClCompile>
+    <ClCompile Include="memory_protection.cpp">
+      <Filter>modules</Filter>
+    </ClCompile>
+    <ClCompile Include="file_utils.cpp">
+      <Filter>utils</Filter>
+    </ClCompile>
+    <ClCompile Include="config_parser.cpp">
+      <Filter>utils</Filter>
+    </ClCompile>
+    <ClCompile Include="signature_verification.cpp">
+      <Filter>modules</Filter>
+    </ClCompile>
+    <ClCompile Include="secure_boot.cpp">
+      <Filter>modules</Filter>
+    </ClCompile>
+    <ClCompile Include="memory_management.cpp">
+      <Filter>modules</Filter>
+    </ClCompile>
+    <ClCompile Include="address_isolation.cpp">
+      <Filter>modules</Filter>
+    </ClCompile>
+    <ClCompile Include="fs_integrity.cpp">
+      <Filter>modules</Filter>
+    </ClCompile>
+    <ClCompile Include="critical_sections.cpp">
+      <Filter>modules</Filter>
+    </ClCompile>
+    <ClCompile Include="event_logging.cpp">
+      <Filter>modules</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="security_module.h">
+      <Filter>main</Filter>
+    </ClInclude>
+    <ClInclude Include="file_utils.h">
+      <Filter>utils</Filter>
+    </ClInclude>
+    <ClInclude Include="config_parser.h">
+      <Filter>utils</Filter>
+    </ClInclude>
+    <ClInclude Include="memory_protection.h">
+      <Filter>modules</Filter>
+    </ClInclude>
+    <ClInclude Include="signature_verification.h">
+      <Filter>modules</Filter>
+    </ClInclude>
+    <ClInclude Include="secure_boot.h">
+      <Filter>modules</Filter>
+    </ClInclude>
+    <ClInclude Include="memory_management.h">
+      <Filter>modules</Filter>
+    </ClInclude>
+    <ClInclude Include="address_isolation.h">
+      <Filter>modules</Filter>
+    </ClInclude>
+    <ClInclude Include="fs_integrity.h">
+      <Filter>modules</Filter>
+    </ClInclude>
+    <ClInclude Include="critical_sections.h">
+      <Filter>modules</Filter>
+    </ClInclude>
+    <ClInclude Include="event_logging.h">
+      <Filter>modules</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>
